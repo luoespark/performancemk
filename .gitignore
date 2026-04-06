@@ -1,0 +1,6 @@
+.env
+__pycache__/
+charts/
+*.pyc
+data/
+daily_report_*.html
